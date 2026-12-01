@@ -2,7 +2,7 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title xml:lang="it">Canneti a Fiacchi (Ribano, 19 Ottobre 1712)</title>
+            <title xml:lang="it">Canneti a Fiacchi (Ribano, 19 Novembre 1712)</title>
             <author ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</author>
          </titleStmt>
          <publicationStmt>
@@ -36,7 +36,7 @@
          <correspDesc>
             <correspAction type="sent">
                <persName ref="#DLCL_CF_PC0001" key="DLCL_CF_PC0001">Pietro Canneti</persName>
-               <date when-iso="1712-10-19"/>
+               <date when-iso="1712-11-19"/>
                <placeName ref="#DLCL_CF_L0006" key="DLCL_CF_L0006">Ribano</placeName>
             </correspAction>
             <correspAction type="received">
@@ -63,7 +63,7 @@
       <graphic n="2r" url="https://www.cdc.classense.ra.it/iiif/2/24834/full/800,/0/default.jpg"/>
       <graphic n="2v" url="https://www.cdc.classense.ra.it/iiif/2/24835/full/800,/0/default.jpg"/>
    </facsimile>
-   <text type="letter" n="Canneti a Fiacchi (Ribano, 19 Ottobre 1712)">
+   <text type="letter" n="Canneti a Fiacchi (Ribano, 19 Novembre 1712)">
       <body>
          <div type="transcription">
             <pb xml:id="DLCL_CF_E10004_L_C1R" n="1 - Recto" facs="https://www.cdc.classense.ra.it/iiif/2/20821/full/800,/0/default.jpg"/>
